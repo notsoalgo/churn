@@ -1,0 +1,4 @@
+lead_id,name,last_seen_days,plan_stage,sessions_7d,tickets_open,risk_score,why_top
+101,A. Sharma,4,trial,1,2,0.84,No session 3d; 2 open tickets
+102,B. Iyer,1,trial,5,0,0.21,Active 5 sessions; no tickets
+103,C. Gupta,6,paid-month1,0,1,0.92,Churn cohort; no usage 6d
